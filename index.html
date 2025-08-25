@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Exercícios JavaScript</title>
+    </head>
+
+    <body>
+
+        <h1>Exercícios JavaScript</h1>
+
+        <section>
+
+            <h2>Estruturas Condicionais</h2>
+            
+            <div>
+                <h3>Exercício 1</h3>
+                <p>Elaborar um programa que leia um número. Informe se ele é par ou ímpar.</p>
+
+                <form class="impar-par-form">
+                    <label for="numParImpar">Número:</label>
+                    <input type="number" id="numParImpar" name="numParImpar" placeholder="Informe um número">
+                    <button type="submit" id="submitParImpar">Verificar</button>
+                </form>
+
+                <p class="result-text" id="imparParResult">O resultado aparecerá aqui</p>
+            </div>
+
+            <div>
+                <h3>Exercício 2</h3>
+                <p>Elaborar um programa que leia a velocidade permitida em uma estrada e a velocidade de um condutor. Se a velocidade for inferior ou igual à permitida, exiba “Sem
+                    Multa”. Se a velocidade for de até 20% maior que a
+                    permitida, exiba “Multa Leve”. E, se a velocidade for
+                    superior a 20% da velocidade permitida, exiba “Multa
+                    Grave</p>
+
+                <form class="velocidade-form">
+                    <label for="maxVelocityTxt">Velocidade Máxima Permitida:</label><br>
+                    <input type="number" id="maxVelocityTxt" name="maxVelocityTxt" placeholder="Informe a velocidade máxima em km/h"><br>
+                    <label for="carVelocityTxt">Velocidade do Veículo:</label><br>
+                    <input type="number" id="carVelocityTxt" name="carVelocityTxt" placeholder="Informe a velocidade em km/h"><br>
+                    <button type="submit" id="submitMaxVelocity">Verificar</button>
+                </form>
+
+                <p class="result-text" id="maxVelocityResult">O resultado aparecerá aqui</p>
+            </div>
+
+            <div>
+                <h3>Exercício 3</h3>
+                <p>Elaborar um programa para simular um parquímetro, o
+                    qual leia o valor de moedas depositado em um terminal de
+                    estacionamento rotativo. O programa deve informar o tempo
+                    de permanência do veículo no local e o troco (se existir) ao
+                    se clicar no botão. Se o valor for inferior ao tempo mínimo,
+                    exiba a mensagem: “Valor Insuficiente”. Considerar os
+                    valores/tempos a Tabela (o máximo é 120 min)</p>
+            
+                    <form class="paquimetro-form">
+                        <label for="valorPaquimetro">Paquimetro:</label>
+                        <input type="number" id="valorPaquimetro" name="valorPaquimetro" placeholder="Informe o valor em R$">
+                        <button type="submit" id="submitPaquimetro">Obter informações</button>
+                    </form>
+    
+                    <p class="result-text" id="paquimetroResult">O resultado aparecerá aqui</p>   
+                    <p class="result-text" id="paquimetrotTroco"></p>    
+            </div>
+
+        </section>
+        
+        <script src="questoes.js"></script>
+    </body>
+
+</html>
